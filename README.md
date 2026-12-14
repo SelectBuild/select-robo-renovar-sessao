@@ -6,27 +6,40 @@ programar nem usar o Terminal — é só descarregar e executar.
 
 ## Para quem vai usar
 
-1. Descarrega o ficheiro da tua plataforma na página de
-   [Releases](../../releases/latest):
+1. Descarrega o ficheiro da tua plataforma na página **"Renovar sessão"**
+   do dashboard do Robô Select. Os ficheiros estão no Google Drive da
+   Select Build e só abrem com uma conta da organização (se o Drive
+   avisar que não consegue verificar vírus, escolhe "Descarregar mesmo
+   assim").
    - **Mac:** `RenovarSessaoSelectBuild-mac.zip`
    - **Windows:** `RenovarSessaoSelectBuild-windows.exe`
-2. **Mac:** dá duplo-clique no `.zip` para descomprimir (o Mac faz isto
-   sozinho), depois clica com o botão direito no ficheiro
-   `RenovarSessaoSelectBuild-mac` → "Abrir". **Windows:** duplo-clique
-   directo no `.exe`. Em ambos os casos o sistema operativo mostra um
-   aviso de "origem não identificada" — é normal, porque a ferramenta
-   ainda não tem uma assinatura digital paga; escolhe "Abrir"/"Executar
-   mesmo assim".
+2. **Mac:** dá duplo-clique no `.zip` para descomprimir; aparece o
+   ficheiro `RenovarSessaoSelectBuild` (ícone de terminal preto). Clica
+   com o botão direito → "Abrir". No macOS 15 ou mais recente, se o Mac
+   bloquear, vai a **Definições do Sistema → Privacidade e Segurança** e
+   carrega em **"Abrir mesmo assim"**. **Windows:** duplo-clique directo
+   no `.exe` e, no aviso, "Mais informações" → "Executar mesmo assim".
+   Os avisos são normais: a ferramenta ainda não tem assinatura digital
+   paga.
    - Nota técnica: o `.zip` no Mac não é só conveniência — é o que
      preserva a permissão de executar do ficheiro. Um download directo
      (sem zip) perde essa permissão e o Mac abre o ficheiro como texto
      em vez de o correr.
 3. Vai abrir uma janela de terminal e, a seguir, uma janela de browser.
 4. Faz login no Meu Dinheiro com o **formulário de Email + Senha**
-   (não uses o botão "Entrar com a Google" — esse é bloqueado).
-5. Assim que o login terminar, a ferramenta deteta automaticamente,
-   envia a nova sessão para a app do Robô Select, e pode fechar a
-   janela.
+   (não uses o botão "Entrar com a Google" — esse é bloqueado). Se for
+   pedido um código de confirmação por email, vê-o noutro browser ou no
+   telemóvel — não abras o Gmail dentro desta janela.
+5. Quando já estiveres dentro da app do Meu Dinheiro, volta ao terminal
+   e prime **Enter**. A ferramenta envia a nova sessão para a app do
+   Robô Select e mostra "✅ Sessão renovada com sucesso!".
+
+## Publicar uma versão nova (para quem mantém a ferramenta)
+
+1. Criar uma tag `vX.Y.Z` — o GitHub Actions compila e cria a Release.
+2. Descarregar da Release o `-mac.zip` e o `-windows.exe`.
+3. No Google Drive, em cada ficheiro: **"Gerir versões" → "Carregar nova
+   versão"**. Assim os links usados pelo dashboard não mudam.
 
 ## Como funciona (nota técnica)
 
